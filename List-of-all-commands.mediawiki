@@ -21,18 +21,18 @@ Performing results in a user being added to a cooldown table. The amount of cool
 
 ==Public commands==
 * '''!quote''' - returns a random quote
-* '''!wr''' - returns world record for current game (or search) - see [[Leaderboards/World Record|World Record]].
-* '''!pb''' - returns runner's PB for current game (or search) - see [[Leaderboards/World Record|World Record]].
+* '''!wr''' - returns world record for current game (or search) - see [[Leaderboards#World Record|World Record]].
+* '''!pb''' - returns runner's PB for current game (or search) - see [[Leaderboards#World Record|World Record]].
 * '''!srl''' - returns a kadgar link with every runner in the same race on SpeedRunsLive.
 
 ==VIP commands==
 * '''!updatestatus''' - Updates Twitch online status and a game using info from Twitch API (may take few min. before API updates it)
-* '''!quote add''' - Adds a quote - see [[Quotes/Add Quote|Add quote]].
+* '''!quote add''' - Adds a quote - see [[Quotes#Add Quote|Add quote]].
 
 ==Moderator commands==
-* '''!leaderboards''' - Sets game, streamer name etc. See [[Leaderboards/Set Properties|Set Properties for Leaderboards]].
+* '''!leaderboards''' - Sets game, streamer name etc. See [[Leaderboards#Set Properties|Set Properties for Leaderboards]].
 * '''!intervalmessages''' - Adds / Removes / Updates interval message. See [[Interval Messages]].
-* '''!quote remove''' Removes quote. See [[Quotes/Remove Quote|Remove Quote]].
+* '''!quote remove''' Removes quote. See [[Quotes#Remove Quote|Remove Quote]].
 * '''!cvars''' Adds / Updates / Removes custom cvar. See [[Custom cvars]].
 
 ==Supermod commands===
