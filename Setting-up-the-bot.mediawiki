@@ -19,8 +19,10 @@ With a SuiBot-V2 it is now much easier to set up the bot. Just download the rece
 # And that's it. When you want to run the bot, just click '''File -> Run bot'''.
 
 ===Requirements===
-* SuiBot-V2 requires .NET Framework 4.5 or Mono libraries to run. This results in particular requirements:
-** Windows Vista / 7 / 8 / 8.1 / 10
-** Any Linux that has Mono libraries (including Raspbian!)
-** Possibly OS X, but I am not testing those.
-* Bot was written in '''Visual Studios Community Edition 2017'''. After some minor changes it should compile in '''VS2015''' and possibly '''Mono Develop'''. This is partially due to some inline expressions used that were added 2017 version of Visual Studio. For optimal performance, make sure to compile and use '''Release build''' instead of '''Debug'''.
+SuiBot-V2 requires .NET Framework 4.5 or Mono libraries to run. This results in particular requirements:
+* Windows Vista / 7 / 8 / 8.1 / 10
+* Any Linux that has Mono libraries (including Raspbian!)
+* Possibly OS X, but I am not testing those.
+
+==Compilation==
+Bot was written in '''Visual Studios Community Edition 2017'''. After some minor changes it should compile in '''VS2015''' and possibly '''Mono Develop'''. This is partially due to some inline expressions used that were added 2017 version of Visual Studio. For optimal performance, make sure to compile and use '''Release build''' instead of '''Debug'''.
