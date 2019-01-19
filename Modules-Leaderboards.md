@@ -7,8 +7,8 @@ Leaderboards is a module related to a website Speedrun.com. It is responsible fo
 
 ## Syntax lookup
 In addition to legacy methods inherited from SuiBot Console, SuiBot V2 also offers a leaderboards syntax for a search. Parameters for it are:
-* game
-* category
-* level
-Each parameter should be followed by a colon character ''':''' and its argument. Arguments can be provided inside of quotation marks '''"''' if there are whitespaces present or without them for a single word. Here are examples of some syntax lookups using !wr command.
+* ```game```
+* ```category```
+* ```level```
+Each parameter should be followed by a colon character ``:`` and its argument. Arguments can be provided inside of quotation marks ``"`` if there are whitespaces present or without them for a single word. Here are examples of some syntax lookups using !wr command.
 * ```!wr game:```
