@@ -1,0 +1,5 @@
+* [[Home]]
+* [[Setting up the bot]]
+* [[List of all commands]]
+* [[Modules]]
+** [[Modules Leaderboards|Leaderboards]]
