@@ -1,11 +1,11 @@
 Leaderboards is a module related to a website Speedrun.com. It is responsible for looking up speedrun times and returning results in the chat. Below are examples of how to use it.
 
-==World Record==
-===Legacy methods===
-* '''!wr''' - Returns current best time for currently streamed game.
-* '''!wr %game%''' - Returns current best time for specified game. In place of %game% you can provide either game name or short name (url). e.g. '''!wr Deus Ex'''
+# World Record
+## Legacy methods
+* ```!wr``` - Returns current best time for currently streamed game.
+* ```!wr **%game%**``` - Returns current best time for specified game. In place of %game% you can provide either game name or short name (url). e.g. '''!wr Deus Ex'''
 
-===Syntax lookup===
+## Syntax lookup
 In addition to legacy methods inherited from SuiBot Console, SuiBot V2 also offers a leaderboards syntax for a search. Parameters for it are:
 * game
 * category
