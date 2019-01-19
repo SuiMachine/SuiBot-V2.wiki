@@ -27,13 +27,13 @@ Performing results in a user being added to a cooldown table. The amount of cool
 
 ==VIP commands==
 * '''!updatestatus''' - Updates Twitch online status and a game using info from Twitch API (may take few min. before API updates it)
-* '''!quote add''' - Adds a quote - see [[Quotes#Add Quote|Add quote]].
+* '''!quote add''' - Adds a quote - see [[Modules-Quotes#adding-quotes|Adding quotes]].
 
 ==Moderator commands==
 * '''!leaderboards''' - Sets game, streamer name etc. See [[Modules-Leaderboards#set-properties|Set Properties for Leaderboards]].
 * '''!intervalmessages''' - Adds / Removes / Updates interval message. See [[Interval Messages]].
-* '''!quote remove''' Removes quote. See [[Quotes#Remove Quote|Remove Quote]].
-* '''!cvars''' Adds / Updates / Removes custom cvar. See [[Custom cvars]].
+* '''!quote remove''' Removes quote. See [[Modules-Quotes#removing-quotes|Removing quotes]].
+* '''!cvars''' Adds / Updates / Removes custom cvar. See [[Modules-Custom-cvars|Custom cvars]].
 
 ==Supermod commands==
 * '''!killbot''' - Disconnects bot from current channel.
