@@ -3,3 +3,4 @@
 * [[List of all commands]]
 * [[Modules]]
 ** [[Modules Leaderboards|Leaderboards]]
+** [[Modules Quotes|Quotes]]
