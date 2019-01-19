@@ -2,7 +2,7 @@ Note #1 - Some of the commands may not be available in all channels!<br />
 Note #2 - Commands are NOT case-sensitive. If you want to write like an idiot !GeTnUmBeRoFqUoTeS - you can.... idiot.
 
 ==Cooldowns table==
-Default cooldown: 30s.
+Performing results in a user being added to a cooldown table. The amount of cooldown depends on a role in chat. Following table lists how the roles affect cooldowns.
 {|
 |-
 ! Role !! Cooldown (seconds of default)
