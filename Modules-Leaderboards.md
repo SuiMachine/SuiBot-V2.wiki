@@ -15,5 +15,5 @@ Each parameter should be followed by a colon character ``:`` and its argument. A
 * ```!wr game:dxhr``` - Find a best time for default category for DXHR.
 * ```!wr game:"Deus Ex: Human Revolution"``` Find a best time for default category for Deus Ex Human Revolution.
 * ```!wr game:"Deus Ex: Human Revolution", category:"All Missions"``` - Find best time for "All Missions" category in Deus Ex Human Revolution.
-* ```!wr game:"Hitman: Contracts", level:"The Bjarkhov Bomb" - Find the best time on level "The Bjarkhov Bomb" of default category in "Hitman: Contracts"
-* ```!wr game:"Hitman: Contracts", level:"The Bjarkhov Bomb", category:"Silent Assassin" - Find the best time on level "The Bjarkhov Bomb" for category "Silent Assassin" in Hitman: Contracts.
+* ```!wr game:"Hitman: Contracts", level:"The Bjarkhov Bomb"``` - Find the best time on level "The Bjarkhov Bomb" of default category in "Hitman: Contracts"
+* ```!wr game:"Hitman: Contracts", level:"The Bjarkhov Bomb", category:"Silent Assassin"``` - Find the best time on level "The Bjarkhov Bomb" for category "Silent Assassin" in Hitman: Contracts.
