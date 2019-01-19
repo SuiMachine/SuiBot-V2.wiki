@@ -26,6 +26,6 @@ In addition to looking up for best time, SuiBot V2 can also look up the best tim
 # Set Properties
 Moderators can also set properties for leaderboards module. Setting properties starts with ```!leaderboards``` command and should be followed up by one of the following properties after whitespace. Below are examples of possible functions.
 * Username
->* ```!leaderboards username %USERNAME%``` - Sets username for ```!pb``` searches.
->* ```!leaderboards username``` - Resets the leaderboard to empty string (no user).
+* * ```!leaderboards username %USERNAME%``` - Sets username for ```!pb``` searches.
+* * ```!leaderboards username``` - Resets the leaderboard to empty string (no user).
 
