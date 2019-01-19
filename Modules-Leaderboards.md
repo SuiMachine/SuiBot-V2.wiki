@@ -10,6 +10,7 @@ In addition to legacy methods inherited from SuiBot Console, SuiBot V2 also offe
 * ```game```
 * ```category```
 * ```level```
+
 Each parameter should be followed by a colon character ``:`` and its argument. Arguments can be provided inside of quotation marks ``"`` if there are whitespaces present or without them for a single word. Here are examples of some syntax lookups using !wr command.
 * ```!wr game:dxhr``` - Find a best time for default category for DXHR.
 * ```!wr game:"Deus Ex: Human Revolution"``` Find a best time for default category for Deus Ex Human Revolution.
