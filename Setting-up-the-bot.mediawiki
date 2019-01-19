@@ -1,4 +1,6 @@
-With a SuiBot-V2 it is now much easier to set up the bot. Just download the recent repository, either compiling a new release or just taking current build from Release directory. Then:
+With a SuiBot-V2 it is now much easier to set up the bot. Just download the recent repository, either compiling a new release or just taking current build from Release directory. 
+
+Then:
 # Log in to an account you want to use as a bot in your browser (can be your own).
 # Launch ''SuiBot-V2-Windows.exe''
 # Go to File -> Connection settings.
