@@ -2,16 +2,22 @@ Note #1 - Some of the commands may not be available in all channels!<br />
 Note #2 - Commands are NOT case-sensitive. If you want to write like an idiot !GeTnUmBeRoFqUoTeS - you can.... idiot.
 
 ==Cooldowns table==
+Default cooldown: 30s.
 {|
-|Orange
-|Apple
 |-
-|Bread
-|Pie
+! Role !! Cooldown (seconds of default)
 |-
-|Butter
-|Ice cream 
+| User || 100% (30s)
+|-
+| Subscriber || 50% (15s)
+|-
+| VIP || 5%  (1s)
+|-
+| Moderator || 0% (0s)
+|-
+| Supermod || 0% (0s)
 |}
+
 
 ==Public commands==
 * '''!quote''' - returns a random quote
