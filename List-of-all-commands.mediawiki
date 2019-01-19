@@ -35,5 +35,5 @@ Performing results in a user being added to a cooldown table. The amount of cool
 * '''!quote remove''' Removes quote. See [[Quotes#Remove Quote|Remove Quote]].
 * '''!cvars''' Adds / Updates / Removes custom cvar. See [[Custom cvars]].
 
-==Supermod commands===
+==Supermod commands==
 * '''!killbot''' - Disconnects bot from current channel.
