@@ -7,4 +7,4 @@ This wiki may get outdated. Just saying.
 ## [[List of all commands#Commands|Commands]]
 ## [[List of all commands#Mod commands|Mod commands]]
 ## [[List of all commands#SuperMod commands|SuperMod commands]]
-# [[Compassion to SuiBot Console]]
+# [[Comparison to SuiBot Console]]
