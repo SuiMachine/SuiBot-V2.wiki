@@ -1,19 +1,19 @@
 With a SuiBot-V2 it is now much easier to set up the bot. Just download the recent repository, either compiling a new release or just taking current build from Release directory. 
 
-Then:
-# Log in to an account you want to use as a bot in your browser (can be your own).
-# Launch ''SuiBot-V2-Windows.exe''
-# Go to File -> Connection settings.
-# Type in the username of a your bot's account.
-# Click ''Obtain Oauth''.
-# Past the url in your browser's address field.
+'''Then:'''
+# Log in to an account you want to use as a bot '''in your browser''' (can be your own).
+# Launch '''SuiBot-V2-Windows.exe'''
+# Go to '''File -> Connection settings'''.
+# Type in the '''username of a your bot's account'''.
+# Click '''Obtain Oauth'''.
+# Paste the url in your ''browser's address field''.
 # Authenticate the bot on Twitch's website.
-# Copy returned authentication key to a password field inside of a bot.
-# Click ''Test Connection'' to test the key or just close the window by pressing ''OK''.
-# Now go to Channels -> Edit list.
+# '''Copy returned authentication key to a password field inside of a bot'''.
+# Click '''Test Connection''' to test the key or just close the window by pressing '''OK'''.
+# Now go to '''Channels -> Edit list'''.
 # Right click in a list box and press Add to add new channel to join as a bot (you can join more than one channel, but make sure people who you join won't mind bot being there).
-# Close the Edit to list of channels window.
-# Go to Channels -> Edit channel settings -> *your channel name* -> General features.
-# Enable which modules you want to use and click OK.
+# Close the '''Edit to list of channels''' window.
+# Go to '''Channels -> Edit channel settings -> ''*your channel name*'' -> General features'''.
+# Enable which modules you want to use and click '''OK''.
 # Configure modules the same way.
-# And that's it. When you want to run the bot, just click File -> Run bot.
+# And that's it. When you want to run the bot, just click '''File -> Run bot'''.
