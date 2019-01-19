@@ -1,0 +1,6 @@
+Leaderboards is a module related to a website Speedrun.com. It is responsible for looking up speedrun times and returning results in the chat. Below are examples of how to use it.
+
+==World Record==
+===No parameters===
+* '''!wr''' - Returns current best time for currently streamed game.
+* '''!wr %game%''' - Returns current best time for specified game. In place of %game% you can provide either game name or short name (url). e.g. '''!wr Deus Ex'''
