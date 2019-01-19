@@ -3,7 +3,7 @@ Leaderboards is a module related to a website Speedrun.com. It is responsible fo
 # World Record
 ## Legacy methods
 * ```!wr``` - Returns current best time for currently streamed game.
-* ```!wr **%game%**``` - Returns current best time for specified game. In place of %game% you can provide either game name or short name (url). e.g. '''!wr Deus Ex'''
+* ```!wr %game%``` - Returns current best time for specified game. In place of **%game%** you can provide either game name or short name (url). e.g. '''!wr Deus Ex'''
 
 ## Syntax lookup
 In addition to legacy methods inherited from SuiBot Console, SuiBot V2 also offers a leaderboards syntax for a search. Parameters for it are:
@@ -11,4 +11,6 @@ In addition to legacy methods inherited from SuiBot Console, SuiBot V2 also offe
 * ```category```
 * ```level```
 Each parameter should be followed by a colon character ``:`` and its argument. Arguments can be provided inside of quotation marks ``"`` if there are whitespaces present or without them for a single word. Here are examples of some syntax lookups using !wr command.
-* ```!wr game:```
+* ```!wr game:dxhr``` - Find a best time for default category for DXHR.
+* ```!wr game:"Deus Ex: Human Revolution"``` Find a best time for default category for Deus Ex Human Revolution.
+* ```!wr game:"Deus Ex: Human Revolution", category:"All Missions"``` - Find best time for "All Missions" category in Deus Ex Human Revolution.
