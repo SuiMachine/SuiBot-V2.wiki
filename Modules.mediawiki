@@ -1,1 +1,6 @@
-[[Modules/Leaderboards]]
+SuiBot is divided into multiple Modules. These are:
+* [[Modules/Chat Filtering|Chat Filtering]]
+* [[Modules/Custom Cvars|Custom cvars]]
+* [[Modules/Interval Messages|Interval Messages]]
+* [[Modules/Leaderboards|Leaderboards]]
+* [[Modules/Quotes|Quotes]]
