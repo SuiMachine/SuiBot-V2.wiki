@@ -24,4 +24,7 @@ Each parameter should be followed by a colon character ``:`` and its argument. A
 In addition to looking up for best time, SuiBot V2 can also look up the best time of a runner. The rules are identical as with ```!wr``` command, with the exception that the personal best is being searched for. Do note that the runner's name has to be set up for leadearboards. See [Set Properties](Modules-Leaderboards#set-properties)
 
 # Set Properties
-Moderators can also set properties.
+Moderators can also set properties for leaderboards module. Setting properties starts with ```!leaderboards``` command and should be followed up by one of the following properties after whitespace. Below are examples of possible functions.
+* Username
+** ```!leaderboards username %USERNAME%``` - Sets username for ```!pb``` searches.
+** ```!leaderboards username``` - Resets the leaderboard to empty string (no user).
