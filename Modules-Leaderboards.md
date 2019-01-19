@@ -21,4 +21,7 @@ Each parameter should be followed by a colon character ``:`` and its argument. A
 * ```!wr game:"this", level:"The Bjarkhov Bomb", category:"Silent Assassin"``` - same as above. ``this`` as a game name always uses currently streamed game title.
 
 # Personal best
-In addition to looking up for best time, SuiBot V2 can also look up the best time of a runner. The rules are identical as with ```!wr``` command, with the exception that the personal best is being searched for. Do note that the runner's name has to be set up for leadearboards.
+In addition to looking up for best time, SuiBot V2 can also look up the best time of a runner. The rules are identical as with ```!wr``` command, with the exception that the personal best is being searched for. Do note that the runner's name has to be set up for leadearboards. See [Set Properties](#Set Properties).
+
+# Set Properties
+Moderators can also set properties.
