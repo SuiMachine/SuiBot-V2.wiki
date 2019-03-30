@@ -15,10 +15,14 @@ Note to use !setProperty command, a user has to have at least moderator rights.
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <ChannelConfig xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-  <SuperMods />
+  <SuperMods>
+    <SuperMod>user1</SuperMod>
+    <SuperMod>user2</SuperMod>
+    <SuperMod>user3</SuperMod>
+  </SuperMods>
   <QuotesEnabled>true</QuotesEnabled>
   <CustomCvarsEnabled>true</CustomCvarsEnabled>
-  <AskEnabled>true</AskEnabled>
+  <AskEnabled>false</AskEnabled>
   <FilteringEnabled>true</FilteringEnabled>
   <FilteringHarsh>false</FilteringHarsh>
   <ViewerPBEnabled>false</ViewerPBEnabled>
