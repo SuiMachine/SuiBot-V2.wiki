@@ -34,6 +34,8 @@ Performing results in a user being added to a cooldown table. The amount of cool
 * '''!intervalmessages''' - Adds / Removes / Updates interval message. See [[Interval Messages]].
 * '''!quote remove''' Removes quote. See [[Modules-Quotes#removing-quotes|Removing quotes]].
 * '''!cvars''' Adds / Updates / Removes custom cvar. See [[Modules-Custom-cvars|Custom cvars]].
+* '''!getProperty''' - Gets a property value from [[Channel config|ChannelConfig]] object.
+* '''!setProperty''' - Sets a property inside of [[Channel config|ChannelConfig]] object.
 
 ==Supermod commands==
 * '''!killbot''' - Disconnects bot from current channel.
