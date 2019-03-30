@@ -4,3 +4,6 @@
 * [[Modules]]
 ** [[Modules Leaderboards|Leaderboards]]
 ** [[Modules Quotes|Quotes]]
+* [[Config]]
+** [[Core config]]
+** [[Channel config]]
