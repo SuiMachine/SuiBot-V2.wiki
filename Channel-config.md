@@ -10,3 +10,19 @@ or using ``!setProperty`` command:
 * e.g. ```!setPropety QuotesEnabled true```
 
 Note to use !setProperty command, a user has to have at least moderator rights.
+
+# Example config
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<ChannelConfig xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SuperMods />
+  <QuotesEnabled>true</QuotesEnabled>
+  <CustomCvarsEnabled>true</CustomCvarsEnabled>
+  <AskEnabled>true</AskEnabled>
+  <FilteringEnabled>true</FilteringEnabled>
+  <FilteringHarsh>false</FilteringHarsh>
+  <ViewerPBEnabled>false</ViewerPBEnabled>
+  <IntervalMessageEnabled>true</IntervalMessageEnabled>
+  <LeaderboardsEnabled>true</LeaderboardsEnabled>
+  <LeaderboardsUsername>SuicideMachine</LeaderboardsUsername>
+</ChannelConfig>```
