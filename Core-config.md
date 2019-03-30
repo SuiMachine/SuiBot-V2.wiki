@@ -1,4 +1,4 @@
-Core config is a XML file containing information shared between all channels to a channel, which is which channels to join and commands of which users to ignore.
+Core config is a XML file containing information shared between all channels to a channel, which is which channels to join and commands of which users to ignore. It is stored in:
 * ```<Work Folder>/Bot/Config.xml```
 
 # Example content
