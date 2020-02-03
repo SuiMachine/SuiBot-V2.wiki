@@ -14,3 +14,5 @@ To remove the cvar a user also have to be a moderator. Removing cvar is done via
 * ```!cvar remove <cvar id>```    
 or    
 * ```!cvar remove <cvar name>```
+
+Cvar names are NOT case sensitive!
