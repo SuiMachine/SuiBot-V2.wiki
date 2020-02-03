@@ -11,6 +11,6 @@ Example:
 
 # Removing cvar
 To remove the cvar a user also have to be a moderator. Removing cvar is done via command:
-* ```!cvar remove <cvar id>```
-or
+* ```!cvar remove <cvar id>```    
+or    
 * ```!cvar remove <cvar name>```
