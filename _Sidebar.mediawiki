@@ -2,6 +2,7 @@
 * [[Setting up the bot]]
 * [[List of all commands]]
 * [[Modules]]
+** [[Modules Cvars|Cvars]]
 ** [[Modules Leaderboards|Leaderboards]]
 ** [[Modules Quotes|Quotes]]
 * [[Configs]]
