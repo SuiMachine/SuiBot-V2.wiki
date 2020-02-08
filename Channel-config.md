@@ -5,7 +5,7 @@ Properties stored in this file can be set either via the Suibot-V2-Windows UI us
 * ```Channels -> Edit channel settings -> <channel_name> -> General features```
 
 or using ``!setProperty`` command:
-*```!setProperty <property name> <value>```
+* ```!setProperty <property name> <value>```
 
 * e.g. ```!setPropety QuotesEnabled true```
 
