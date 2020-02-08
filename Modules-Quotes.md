@@ -1,5 +1,8 @@
 Quotes module allows to store quotes. You can use it for pretty much whatever you want, either something funny stated in a chat, something smart that you have found online or in a book - whatever you want.
 
+Content of custom cvars is stored in:
+* ```Bot/Channels/<Channel>/Quotes.xml```
+
 # Basic usage
 * ```!quote``` - Returns a random quote.
 * ```!quote last``` - Returns last added quote.
