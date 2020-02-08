@@ -20,7 +20,7 @@ With a SuiBot-V2 it is now much easier to set up the bot. Just download the rece
 
 ==Requirements==
 SuiBot-V2 requires .NET Framework 4.5 or Mono libraries to run. This results in particular requirements:
-* Windows Vista / 7 / 8 / 8.1 / 10
+* Windows 7 / 8 / 8.1 / 10
 * Any Linux that has Mono libraries (including Raspbian!)
 * Possibly OS X, but I am not testing those.
 
