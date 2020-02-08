@@ -1,6 +1,7 @@
 Chat Filtering is a module that checks all messages in a chat that against the list of Regex syntaxes. Users with roles VIP / Trusted, Mods and SuperMods are excluded from filtering.
 
 Content of filters is stored in:
+
 ```Bot/Channels/<Channel>/ChatFilters.xml```
 
 # Adding a filter
