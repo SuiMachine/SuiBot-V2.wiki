@@ -32,6 +32,7 @@ Performing results in a user being added to a cooldown table. The amount of cool
 
 ==Moderator commands==
 * '''!leaderboards''' - Sets game, streamer name etc. See [[Modules-Leaderboards#set-properties|Set Properties for Leaderboards]].
+* '''!chatfilter''' - Adds / Removes / Updates / Searches for Chat Filter. See [[Modules-Chat-Filtering|Chat Filtering]].
 * '''!intervalmessages''' - Adds / Removes / Updates interval message. See [[Interval Messages]].
 * '''!quote remove''' Removes quote. See [[Modules-Quotes#removing-quotes|Removing quotes]].
 * '''!cvars''' Adds / Updates / Removes custom cvar. See [[Modules-Custom-cvars|Custom cvars]].
