@@ -24,7 +24,7 @@ or in case of Timeout filters:
 * ```!chatfilter update <type> <filter id> response:"Your response" duration:"Duration in seconds"```
 
 Where ``<filter id>``, either ID (enumerated from 0) should be provided or alternatively word **last** can be used to update the last filter added. For example:
-* ```!chatfilter update timeout last response:"No shilling for Tim Sweeney. GTFO", duration="120"```
+* ```!chatfilter update timeout last response:"No shilling for Tim Sweeney. GTFO", duration:"120"```
 
 # Searching for filter
 TO DO
