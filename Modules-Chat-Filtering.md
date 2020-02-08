@@ -27,7 +27,15 @@ Where ``<filter id>``, either ID (enumerated from 0) should be provided or alter
 * ```!chatfilter update timeout last response:"No shilling for Tim Sweeney. GTFO", duration:"120"```
 
 # Searching for filter
-TO DO
+## Searching with ID
+Filters can be listed using ID, by using command:
+* ```!chatfilter search <type> <id>```
+
+Just like with update, a word last can be used to list last added filter.
+
+## Searching using text lookup
+Alternatively, when ID or type isn't known, a command can be used to find a filter that triggers provided phrase.
+//TODO
 
 # Removing filter
 To remove filter you can either use GUI or utilise following command:
