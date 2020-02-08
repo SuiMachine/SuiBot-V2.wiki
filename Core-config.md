@@ -9,4 +9,5 @@ Core config is a XML file containing information shared between all channels to 
     <Channel>suicidemachine</Channel>
   </ChannelsToJoin>
   <IgnoredUsers />
-</CoreConfig>```
+</CoreConfig>
+```
