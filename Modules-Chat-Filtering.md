@@ -1,8 +1,7 @@
 Chat Filtering is a module that checks all messages in a chat that against the list of Regex syntaxes. Users with roles VIP / Trusted, Mods and SuperMods are excluded from filtering.
 
 Content of filters is stored in:
-
-```Bot/Channels/<Channel>/ChatFilters.xml```
+* ```Bot/Channels/<Channel>/ChatFilters.xml```
 
 # Adding a filter
 Because regex can contain all sort of characters, it's bast to add it using SuiBot-V2-Windows frontend. It can however be added from the chat if the user is a moderator (or higher) using command:
