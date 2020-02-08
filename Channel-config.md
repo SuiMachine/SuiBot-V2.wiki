@@ -29,4 +29,5 @@ Note to use !setProperty command, a user has to have at least moderator rights.
   <IntervalMessageEnabled>true</IntervalMessageEnabled>
   <LeaderboardsEnabled>true</LeaderboardsEnabled>
   <LeaderboardsUsername>SuicideMachine</LeaderboardsUsername>
-</ChannelConfig>```
+</ChannelConfig>
+```
