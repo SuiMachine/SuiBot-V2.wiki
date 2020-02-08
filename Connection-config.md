@@ -12,4 +12,5 @@ It can be edited using SuiBot-V2-Windows UI by going to:
   <Port>6667</Port>
   <Username>suicidemachinebot</Username>
   <Password>authy_here</Password>
-</ConnectionConfig>```
+</ConnectionConfig>
+```
