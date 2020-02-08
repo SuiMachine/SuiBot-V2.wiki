@@ -1,5 +1,8 @@
 Cvars module allows to create and store custom commands that the bot responds to.
 
+Content of custom cvars is stored in:
+* ```Bot/Channels/<Channel>/Cvars.xml```
+
 # Basic usage
 * ```!<command name>``` - Responds to command
 
