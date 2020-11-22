@@ -1,4 +1,4 @@
-SuiBot-V2 works fine using Mono on Raspberry Pi Zero (and probably more powerful ones as well). However, the UI obviously doesn't work. There are also some limitations at least when it comes to a very limited Pi Zero when it comes to performance and as such, I personally recommend restarting Pi once a day to make sure performs relatively well.
+SuiBot-V2 works fine using Mono on Raspberry Pi Zero (and probably more powerful ones as well). However, the UI obviously doesn't work. There are also some issues on hardware limited Pi Zero when it comes to performance and as such, I personally recommend restarting Pi once a day to make sure performs relatively well.
 
 Thus, here are some recommendations on configuring it on Pi Zero:
 
