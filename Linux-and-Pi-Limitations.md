@@ -23,3 +23,27 @@ Content of crontab file (``sudo crontab -e``):
 ```
 
 This restarts the bot at 5:00am
+
+# Bot (user)
+Content of ``/home/bot/startup.sh``:
+```bash
+#!/bin/bash
+
+echo Running SuiBotV2
+screen -d -m -S Bot
+sleep 2
+screen -S Bot -p 0 -X exec bash /home/bot/twitchbot.sh
+sleep 3
+```
+
+Content of ``/home/bot/twitchbot.sh``:
+```bash
+cd /home/bots/SuiBot-V2/
+echo Running SuiBotV2
+mono SuiBot-V2.exe
+```
+
+Content of crontab file (``crontab -e``):
+```
+@reboot sh /home/bot/startup.sh
+```
