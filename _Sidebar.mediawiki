@@ -11,3 +11,4 @@
 ** [[Core config]]
 ** [[Channel config]]
 * [[Linux and Pi Limitations]]
+* [[Working around Pi Zero Limitations]]
