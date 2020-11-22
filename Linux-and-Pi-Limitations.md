@@ -11,12 +11,15 @@ killall -2 mono
 sleep 10;
 done
 
-/sbin/shutdown -r now```
+/sbin/shutdown -r now
+```
 
 This should allow the bot to perform required shutdown tasks (like storing user databases from ram to XML etc.).
 Make sure to set an executable flag with ``chmod 700``.
 
 Content of crontab file (``sudo crontab -e``):
-```0 5 * * * /home/pi/Scripts/Shutdowntasks.sh```
+```
+0 5 * * * /home/pi/Scripts/Shutdowntasks.sh
+```
 
 This restarts the bot at 5:00am
